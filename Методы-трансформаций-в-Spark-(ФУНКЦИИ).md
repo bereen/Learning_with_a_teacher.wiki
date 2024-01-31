@@ -74,3 +74,8 @@ df.join(psf.broadcast(df2), ['province','city'], 'left')
 ...
 df.select('province', 'city').dropDuplicates(['province', 'city']).count()
 ```
+# df.split()
+Разбиваем строку по символу 
+```
+df.select(psf.split(col('strr'), '|')[0].alias('split_string') #в примере берем первую вхождение до символа '|', в случае отсутствия [0] на выводе будет список
+```
