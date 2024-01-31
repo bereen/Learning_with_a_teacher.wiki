@@ -68,7 +68,7 @@ df2.select(
 ...
 df.join(psf.broadcast(df2), ['province','city'], 'left')
 ```
-# dropDuplicates()
+# df.dropDuplicates()
 Метод, аналогичный drop_duplicates() в pandas. Он удаляет дубликаты в одном или нескольких столбцах.
 ```{.pyhon}
 ...
