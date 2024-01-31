@@ -55,8 +55,7 @@ timeprovinceWithRoll = time_province.withColumn("confirmed_roll_7", F.mean("conf
 # фильтруем данные
 timeprovinceWithRoll.filter(timeprovinceWithLag.date > '2020-03-01').show()
 ```
-# расчёт суммы с накоплением
-
+# Расчёт суммы с накоплением
 ```{.python} 
 # импортируем оконную функцию 
 from pyspark.sql.window import Window 
